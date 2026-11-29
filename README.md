@@ -1,4 +1,4 @@
-# whooing-com
+# 후잉가계부
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,87 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-whooing-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://whooing.com/
+후잉가계부는 인터넷 기반 가계부 서비스로, 간편한 입력과 상세한 재무제표 제공을 목표로 합니다. 사용자는 기간별 손익, 자산·부채 현황, 목표·예산 관리 등을 웹과 모바일에서 손쉽게 이용할 수 있습니다. 이 서비스는 무료로 제공되며, 복식부기와 재무상담 기능을 포함하고 있어 개인 및 소규모 사업자에게 적합합니다. 또한, 핀테크 기술을 활용해 실시간 데이터 동기화와 보안을 강화했습니다.
+
+**Areas:** Finance · PersonalFinance · Budgeting · Accounting · FinTech
+
+## 후잉가계부 on APIs.io
+
+Everything profiled for 후잉가계부 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/whooing-com/](https://apis.io/providers/whooing-com/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [후잉가계부 Domain Security](https://apis.io/security/whooing-com/whooing-com-domain-security/)
+- [후잉가계부 Vulnerability Disclosure](https://apis.io/security/whooing-com/whooing-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://whooing.com/)
+- [Sign up](https://whooing.com/auth/register)
+- [Support](https://whooing.com/help)
+- [Security](https://whooing.com/info/privacy)
+- [Status](https://status.whooing.com/)
+
+## API Evangelist rating
+
+**Kin Score 13.6** — emerging · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 13.2 |
+
+**Agent readiness 18.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/whooing-com/](https://apis.io/providers/whooing-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 후잉가계부: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/whooing-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
